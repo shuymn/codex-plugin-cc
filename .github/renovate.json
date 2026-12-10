@@ -1,9 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>shuymn/github-actions#main"],
-  "mise": {
-    "enabled": false
-  },
   "packageRules": [
     {
       "description": "Keep one PR per 0.x dependency; the preset leaves 0.x minors for manual merge, so separate PRs per minor pile up",
